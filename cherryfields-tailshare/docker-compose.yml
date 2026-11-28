@@ -7,20 +7,34 @@ services:
       APP_PORT: 8470
 
   web:
-    image: gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+    image: alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 10s
-    # The tailshare-manager binary is not published; copy it to the app's
-    # data/bin folder on the Umbrel before starting the app.
-    entrypoint:
-      - /app/tailshare-manager
-      - -listen=0.0.0.0:8470
-      - -state=/state
-      - -exclude=/state,/app
-      - -no-auth
+    # Downloads the manager binary for this version from the GitHub release
+    # (checksum-pinned) into data/bin on first start, then runs it.
+    entrypoint: ["/bin/sh", "-euc"]
+    command:
+      - |
+        v=2.0.3
+        case "$$(uname -m)" in
+          aarch64) a=arm64; s=0df40ee81a336705d819fa032204d0dc87960dee31a4a4e3c2094c766d77a666 ;;
+          x86_64)  a=amd64; s=b5657197ebb2f4dd975b00c91113e41dfc07c434de30188ec98add53ae271673 ;;
+          *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
+        esac
+        f=/app/tailshare-manager-$$v-$$a
+        if [ ! -x "$$f" ]; then
+          echo "downloading tailshare-manager $$v ($$a)"
+          wget -qO "$$f.tmp" "https://github.com/pinkfllwyd-cherryfields/umbrel-apps/releases/download/tailshare-v$$v/tailshare-manager-linux-$$a"
+          echo "$$s  $$f.tmp" | sha256sum -c -
+          chmod 755 "$$f.tmp"
+          mv "$$f.tmp" "$$f"
+          find /app -maxdepth 1 -name 'tailshare-manager*' ! -name "$${f##*/}" -exec rm -f {} +
+        fi
+        exec "$$f" -listen=0.0.0.0:8470 -state=/state -exclude=/state,/app -no-auth
     volumes:
-      - ${APP_DATA_DIR}/data/bin:/app:ro
+      # Downloaded manager binary
+      - ${APP_DATA_DIR}/data/bin:/app
       # Share keys, activity log and history
       - ${APP_DATA_DIR}/data/state:/state
       # Shareable folders: add them under the app's Settings → Storage in umbrelOS.

@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-tailshare
 category: files
 name: Tailshare
-version: "2.0.2"
+version: "2.0.3"
 tagline: End-to-end encrypted share links for your files
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/send.png
 description: >-
@@ -15,7 +15,7 @@ description: >-
   The tailshare-manager binary is private: copy it to the app's data/bin folder before
   starting the app.
 releaseNotes: >-
-  Ended shares are now hidden behind a button, each with its activity log, and can be cleared with "Clear history and logs".
+  Ended shares are hidden behind a button, each with its activity log, and can be cleared. The app now downloads its program automatically, so updates apply properly.
 
 developer: cherryfields
 website: https://github.com/tailscale/tailcat
