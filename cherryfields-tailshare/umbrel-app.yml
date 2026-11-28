@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-tailshare
 category: files
 name: Tailshare
-version: "2.0.0"
+version: "2.0.1"
 tagline: End-to-end encrypted share links for your files
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/send.png
 description: >-
@@ -15,7 +15,7 @@ description: >-
   The tailshare-manager binary is private: copy it to the app's data/bin folder before
   starting the app.
 releaseNotes: >-
-  Runs the manager inside the app. Shareable folders now come from umbrelOS storage access.
+  The app now ships its own program, so a fresh install works without any manual steps.
 
 developer: cherryfields
 website: https://github.com/tailscale/tailcat
