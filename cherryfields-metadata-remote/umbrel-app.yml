@@ -2,7 +2,7 @@ manifestVersion: 2.0
 id: cherryfields-metadata-remote
 category: media
 name: Metadata Remote
-version: "1.2.0"
+version: "1.2.1"
 tagline: Edit audio file metadata from your browser
 icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/metadata-remote.png
 description: >-
@@ -14,7 +14,7 @@ description: >-
   Mounts the music folder at /music (read-write), so edits are written straight
   to the audio files. The app has no login of its own; access is protected by
   umbrelOS.
-releaseNotes: ""
+releaseNotes: "Adds the app icon."
 
 developer: wow-signal-dev
 website: https://github.com/wow-signal-dev/metadata-remote
