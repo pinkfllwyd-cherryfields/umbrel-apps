@@ -6,4 +6,4 @@ Community app store for umbrelOS. Add this repo's URL under App Store → ⋯ �
 - `cherryfields-dagu`: Dagu 2.19, cron jobs and scripts with a web UI (basic auth `admin` / umbrel app password).
 - `cherryfields-metadata-remote`: Metadata Remote 1.2.0, web-based audio tag editor.
 - `cherryfields-files-mcp`: filesystem MCP server over Streamable HTTP at `/mcp`, limited to folders mounted under `/data`; API key in `data/api-key`.
-- `cherryfields-tailshare`: Tailshare, end-to-end encrypted share links; shareable folders come from the app's Storage settings. Needs the private tailshare-manager binary in `data/bin`.
+- `cherryfields-tailshare`: Tailshare, end-to-end encrypted share links; shareable folders come from the app's Storage settings. The arm64 manager binary ships in `data/bin` (rebuild with ~/tailshare/build.sh).
