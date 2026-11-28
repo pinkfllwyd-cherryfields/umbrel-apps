@@ -4,13 +4,23 @@ services:
   app_proxy:
     environment:
       APP_HOST: cherryfields-tailshare_web_1
-      APP_PORT: 8080
+      APP_PORT: 8470
 
   web:
-    image: nginx:1.29-alpine@sha256:5616878291a2eed594aee8db4dade5878cf7edcb475e59193904b198d9b830de
+    image: gcr.io/distroless/static-debian12:nonroot@sha256:afa5c872c891853ca7fcf1f12c3edb23f7eeef36189728842dd51042ff57f7ab
+    user: "1000:1000"
     restart: on-failure
-    entrypoint: ["sh", "/entrypoint.sh"]
+    stop_grace_period: 10s
+    # The tailshare-manager binary is not published; copy it to the app's
+    # data/bin folder on the Umbrel before starting the app.
+    entrypoint:
+      - /app/tailshare-manager
+      - -listen=0.0.0.0:8470
+      - -state=/state
+      - -exclude=/state,/app
+      - -no-auth
     volumes:
-      - ${APP_DATA_DIR}/entrypoint.sh:/entrypoint.sh:ro
-      # Password of the host's tailshare-manager (~umbrel/.local/share/tailshare/password)
-      - ${UMBREL_ROOT}/../.local/share/tailshare/password:/run/tailshare-password:ro
+      - ${APP_DATA_DIR}/data/bin:/app:ro
+      # Share keys, activity log and history
+      - ${APP_DATA_DIR}/data/state:/state
+      # Shareable folders: add them under the app's Settings → Storage in umbrelOS.

@@ -2,19 +2,20 @@ manifestVersion: 1
 id: cherryfields-tailshare
 category: files
 name: Tailshare
-version: "1.0.0"
+version: "2.0.0"
 tagline: End-to-end encrypted share links for your files
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/send.png
 description: >-
-  Dashboard launcher for the tailshare manager, which runs on the host as a
-  systemd user service (tailshare-manager on 10.21.0.1:8470). It does not
-  contain tailshare itself.
+  Create browser links for files and folders, with expiry, download counts, an
+  activity log, QR codes and instant revoking. Files go end-to-end encrypted over
+  WireGuard (tailcat), and the page at drop.cherryfields.de/f/ never sees them.
 
 
-  The app is a small nginx proxy. umbrelOS login protects it, and it passes the
-  manager's own password, which it reads from the host, so you log in only once.
-  Install tailshare-manager on the host first, or the app shows a gateway error.
-releaseNotes: ""
+  Only folders you grant under the app's Settings → Storage can be shared.
+  The tailshare-manager binary is private: copy it to the app's data/bin folder before
+  starting the app.
+releaseNotes: >-
+  Runs the manager inside the app. Shareable folders now come from umbrelOS storage access.
 
 developer: cherryfields
 website: https://github.com/tailscale/tailcat

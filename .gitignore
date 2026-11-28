@@ -4,3 +4,9 @@ cherryfields-files-mcp/data/node_modules/
 cherryfields-files-mcp/data/.npm/
 cherryfields-files-mcp/data/.installed
 cherryfields-files-mcp/data/package*.json
+
+# cherryfields-tailshare: private binary and runtime state
+cherryfields-tailshare/data/bin/*
+!cherryfields-tailshare/data/bin/.gitkeep
+cherryfields-tailshare/data/state/*
+!cherryfields-tailshare/data/state/.gitkeep
