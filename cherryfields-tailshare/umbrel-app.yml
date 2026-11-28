@@ -1,0 +1,33 @@
+manifestVersion: 1
+id: cherryfields-tailshare
+category: files
+name: Tailshare
+version: "1.0.0"
+tagline: End-to-end encrypted share links for your files
+icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/send.png
+description: >-
+  Dashboard launcher for the tailshare manager, which runs on the host as a
+  systemd user service (tailshare-manager on 10.21.0.1:8470). It does not
+  contain tailshare itself.
+
+
+  The app is a small nginx proxy. umbrelOS login protects it, and it passes the
+  manager's own password, which it reads from the host, so you log in only once.
+  Install tailshare-manager on the host first, or the app shows a gateway error.
+releaseNotes: ""
+
+developer: cherryfields
+website: https://github.com/tailscale/tailcat
+dependencies: []
+repo: https://github.com/tailscale/tailcat
+support: https://github.com/tailscale/tailcat/issues
+
+port: 8472
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: cherryfields
+submission: ""
