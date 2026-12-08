@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: cherryfields-canary
+category: networking
+name: Canary
+version: "1.0.0"
+tagline: Sends a heartbeat with server stats to the Cloudflare status page
+icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/uptime-kuma.png
+description: >-
+  Posts uptime, load, memory and disk usage of this server every 10 seconds to
+  https://canary.cherryfields.de (a Cloudflare Worker). The status page marks the
+  server as down when no heartbeat arrives for 30 seconds.
+
+
+  Put the Worker's HEARTBEAT_TOKEN into the app's data/state/token file. The app
+  page shows the last sends and any errors.
+releaseNotes: ""
+
+developer: cherryfields
+website: https://canary.cherryfields.de
+dependencies: []
+repo: https://github.com/pinkfllwyd-cherryfields/canary
+support: https://github.com/pinkfllwyd-cherryfields/canary/issues
+
+port: 8478
+gallery: []
+path: ""
+
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: cherryfields
+submission: ""
