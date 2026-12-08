@@ -1,0 +1,44 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: cherryfields-overland_web_1
+      APP_PORT: 8476
+      # The app has its own login (the app password), which also covers access via NPM.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 10s
+    mem_limit: 128m
+    environment:
+      TOKEN: ${APP_PASSWORD}
+    # Downloads the binary for this version from the GitHub release
+    # (checksum-pinned) into data/bin on first start, then runs it.
+    entrypoint: ["/bin/sh", "-euc"]
+    command:
+      - |
+        v=1.0.0
+        case "$$(uname -m)" in
+          aarch64) a=arm64; s=a1550ebf77a1720559e4b701e062494354ca9870f0e3fe4495ea4e39a2c2989a ;;
+          x86_64)  a=amd64; s=60c1eeb7b395c4e24eaf5e134cbc1cd255543df1bdf6d9d24a41a70501897e74 ;;
+          *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
+        esac
+        f=/app/overland-tracks-$$v-$$a
+        if [ ! -x "$$f" ]; then
+          echo "downloading overland-tracks $$v ($$a)"
+          wget -qO "$$f.tmp" "https://github.com/pinkfllwyd-cherryfields/umbrel-apps/releases/download/overland-v$$v/overland-tracks-linux-$$a"
+          echo "$$s  $$f.tmp" | sha256sum -c -
+          chmod 755 "$$f.tmp"
+          mv "$$f.tmp" "$$f"
+          find /app -maxdepth 1 -name 'overland-tracks*' ! -name "$${f##*/}" -exec rm -f {} +
+        fi
+        exec "$$f" -listen=0.0.0.0:8476 -data=/data -tz=Europe/Berlin
+    volumes:
+      # Downloaded binary
+      - ${APP_DATA_DIR}/data/bin:/app
+      # Location history: raw/ (as sent by Overland) and pts/ (compact copy for the map)
+      - ${APP_DATA_DIR}/data/tracks:/data

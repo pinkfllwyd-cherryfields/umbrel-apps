@@ -1,0 +1,34 @@
+manifestVersion: 1
+id: cherryfields-overland
+category: files
+name: Overland Tracks
+version: "1.0.0"
+tagline: Receive and map location history from the Overland iOS app
+icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
+description: >-
+  A small receiver for the Overland iOS app. Overland posts batches of points to
+  /api/overland; they are stored as one file per day, unchanged, plus a compact
+  copy for the map. The web page shows any date range on an OpenStreetMap map,
+  with distance, an accuracy filter, and GPX/GeoJSON export.
+
+
+  Endpoint for Overland: https://<host>/api/overland?token=<app password>.
+  The web page uses the same app password as its login.
+releaseNotes: >-
+  First version.
+developer: cherryfields
+website: https://overland.p3k.app
+dependencies: []
+repo: https://github.com/aaronpk/Overland-iOS
+support: https://github.com/pinkfllwyd-cherryfields/umbrel-apps/issues
+
+port: 8476
+gallery: []
+path: ""
+
+deterministicPassword: true
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: cherryfields
+submission: ""

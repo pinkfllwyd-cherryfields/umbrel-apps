@@ -7,3 +7,4 @@ Community app store for umbrelOS. Add this repo's URL under App Store → ⋯ �
 - `cherryfields-metadata-remote`: Metadata Remote 1.2.0, web-based audio tag editor.
 - `cherryfields-files-mcp`: filesystem MCP server over Streamable HTTP at `/mcp`, limited to folders mounted under `/data`; API key in `data/api-key`.
 - `cherryfields-tailshare`: Tailshare, end-to-end encrypted share links; shareable folders come from the app's Storage settings. The manager binary is downloaded on start from the `tailshare-v<version>` GitHub release (checksum pinned in docker-compose.yml).
+- `cherryfields-overland`: Overland Tracks, receiver and map for the Overland iOS location app; endpoint `/api/overland?token=<app password>`, same password for the web login. Binary downloaded on start from the `overland-v<version>` GitHub release (checksum pinned). Source: ~/overland-receiver on the MacBook Air.
