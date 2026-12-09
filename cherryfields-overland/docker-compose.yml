@@ -21,10 +21,10 @@ services:
     entrypoint: ["/bin/sh", "-euc"]
     command:
       - |
-        v=1.6.0
+        v=1.7.0
         case "$$(uname -m)" in
-          aarch64) a=arm64; s=a919c2659f86bad88e590a24769a67b8e28e9610be87a43c9ac09d5be178118e ;;
-          x86_64)  a=amd64; s=6aa751d0a6b8f77a97c4e48e7a09f437189e94688b34ffa40cbf074a4a6c3caf ;;
+          aarch64) a=arm64; s=830ea777d2fd6e6799d1c0a1c359203578d103847f350a25c6e80e617b140c02 ;;
+          x86_64)  a=amd64; s=b2558f8481d34363272f13597cc552bb8f433a66c22ee6dd934d6fdbc39d971a ;;
           *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
         esac
         f=/app/overland-tracks-$$v-$$a
@@ -40,5 +40,6 @@ services:
     volumes:
       # Downloaded binary
       - ${APP_DATA_DIR}/data/bin:/app
-      # Location history: raw/ (as sent by Overland, never rewritten), idx/ (derived), settings.json
+      # Location history: raw/ (as sent by Overland, never rewritten), idx/ (derived), settings.json,
+      # places.json (check-ins), modes.json, notes.json + notes/ (notes and attached files)
       - ${APP_DATA_DIR}/data/tracks:/data

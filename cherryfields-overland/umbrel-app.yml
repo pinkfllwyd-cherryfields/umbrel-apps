@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.6.0"
+version: "1.7.0"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  The map updates only the days that changed since the last fetch, and also updates when you return to the app.
+  Check-ins with names, icons, notes, photos and files. A time bar across the bottom with stays and exact times. Time per transport mode, smooth zoom and phone gestures, a profile menu, photos from Immich, and settings in tabs.
 developer: cherryfields
 website: https://overland.p3k.app
 dependencies: []
