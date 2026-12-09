@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.1.0"
+version: "1.2.0"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,10 +16,9 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Settings page with filter presets and a live preview: accuracy, outliers, spikes, jitter,
-  time interval, motion, gap splitting and smoothing; areas (circles or Wi-Fi names) and
-  automatic stays merge into arrival and departure points shown as visits on the map.
-  New buttons: My location and Last location. Stored data is never changed by filters.
+  Click a stored point on the settings page to see everything Overland sent with it,
+  which filter removed it, and the distance, time and speed to its neighbours.
+  Both pages refresh every minute while the range includes today.
 developer: cherryfields
 website: https://overland.p3k.app
 dependencies: []
