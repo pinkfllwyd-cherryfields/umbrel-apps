@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.3.0"
+version: "1.4.0"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,10 +16,8 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Jitter now merges a cluster into one point at its accuracy-weighted centre (keeping
-  the first and last time); the time interval merges into two points at the centre.
-  Gaps are drawn as dotted lines. Smoothing really smooths (gaussian, average, curve),
-  with simplify as an option. Areas show on the map only when selected. Zoom to level 22.
+  New design: light and dark mode following the system setting (with a dark map),
+  bottom sheets on phones, floating map buttons, and restyled settings and login pages.
 developer: cherryfields
 website: https://overland.p3k.app
 dependencies: []
