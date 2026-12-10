@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.7.1"
+version: "1.8.0"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,8 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Lines by speed, from grey to green to red, with the transport mode as a pattern (switch under Details). The map keeps its view when going to the settings and back. Tidier check-in editing, live location at the check-in centre, smoother wheel and trackpad zoom.
+  Photos from Immich sit on the line at the time they were taken, merge into one thumbnail with a count where they touch, and load in steps with a counter; a setting limits how many are shown. Dates and times are chosen in one menu, with seconds and easier month and year selection. Choice of how a standing-still point is placed. Includes the changes of 1.7.1: lines by speed, the map keeps its view across the settings.
+
 developer: cherryfields
 website: https://overland.p3k.app
 dependencies: []
