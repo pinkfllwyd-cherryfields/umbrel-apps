@@ -21,16 +21,16 @@ services:
     entrypoint: ["/bin/sh", "-euc"]
     command:
       - |
-        v=1.8.1
+        v=1.8.2
         case "$$(uname -m)" in
-          aarch64) a=arm64; s=5d595cb506456b170affcbd4c2942700d0bdf057d3f9e930db2212632066ad8f ;;
-          x86_64)  a=amd64; s=f4595a8bc9b5e497353607a561d7048d5899ec7da9f8c9a1bb39fdb66c6ec8ed ;;
+          aarch64) a=arm64; s=403ec8b229b2854be4f0e9b9393281408a4a78021d325571988e0bc35c8dab2a ;;
+          x86_64)  a=amd64; s=66f38ba59aaf348961eae237e68719a2f0f79221ab0cc66f29c69f12c1d14fad ;;
           *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
         esac
         f=/app/overland-tracks-$$v-$$a
         if [ ! -x "$$f" ]; then
           echo "downloading overland-tracks $$v ($$a)"
-          wget -qO "$$f.tmp" "https://github.com/pinkfllwyd-cherryfields/umbrel-apps/releases/download/overland-v$$v/overland-tracks-linux-$$a"
+          wget -qO "$$f.tmp" "https://github.com/pinkfllwyd-cherryfields/umbrel-apps/releases/download/overland-v$$v/overland-tracks-maplibre-linux-$$a"
           echo "$$s  $$f.tmp" | sha256sum -c -
           chmod 755 "$$f.tmp"
           mv "$$f.tmp" "$$f"
