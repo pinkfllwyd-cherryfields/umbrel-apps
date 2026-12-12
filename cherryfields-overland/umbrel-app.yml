@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.3"
+version: "1.8.4"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Tracks and check-ins can be added by hand: a track starts and ends at a check-in, the dots in between are routed along roads and can be dragged, and each section can have its own mode. They take priority over recorded points and are marked as manual. Check-in times can be edited. A stay at home is one check-in when you never left. Subway rides start and end at the nearest station entrance. The line can be coloured by time, with arrows showing the direction; trips over each other are listed together on hover and click.
+  Rides show their line (U2, Tram 27/28, Bus 100) and the journey to the next check-in, on hover and in the details. Walks drawn by hand no longer switch between the sides of a street. While a track is edited, its saved version is hidden and everything else is faded. Photos from Immich can start a check-in or be added to one; a check-in's photos and note are shown at the check-in and in its details. Check-ins have their own switch. Subway changes between lines use each line's platform, and no subway is guessed between check-ins added by hand.
 
 developer: cherryfields
 website: https://overland.p3k.app
