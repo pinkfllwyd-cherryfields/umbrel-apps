@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.2"
+version: "1.8.3"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  The map is drawn with MapLibre GL. Check-ins: consecutive ones and those over midnight are merged, a check-in named by hand stays as it is until deleted, own locations (circle or polygon, stored with the places) are suggested rather than named automatically, and the list of unknown check-ins can mark one as passing through. Map data from OpenStreetMap is loaded per area as needed: places with opening hours for naming check-ins, and stops and lines of public transport. Subway, tram and bus rides run from stop to stop along their line, with markers where you got on and off.
+  Tracks and check-ins can be added by hand: a track starts and ends at a check-in, the dots in between are routed along roads and can be dragged, and each section can have its own mode. They take priority over recorded points and are marked as manual. Check-in times can be edited. A stay at home is one check-in when you never left. Subway rides start and end at the nearest station entrance. The line can be coloured by time, with arrows showing the direction; trips over each other are listed together on hover and click.
 
 developer: cherryfields
 website: https://overland.p3k.app
