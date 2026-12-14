@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.5"
+version: "1.8.6"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Trains (S-Bahn) run from station to station with their line names, from the entrance and platform nearest the dots. Tracks are added and edited on the map: Start, End and each dot have a menu with the time, the mode and following roads from there; times stay in order, and changing the start or end moves the check-in there. A check-in with no way to the one before or after offers to add it. A clicked trip is highlighted with its line names. Check-ins meet added tracks to the second. Train is red, car purple.
+  Check-ins named with different places are no longer joined into one when they follow closely; naming a stay leaves another place's check-in in it and takes the time around it. Deleting a check-in added by hand removes it. Added tracks default to walking unless the times leave no time for it. Place lookups answer after 6 s at most with the places known, and a server that refuses (as a ban) is not asked again.
 
 developer: cherryfields
 website: https://overland.p3k.app
