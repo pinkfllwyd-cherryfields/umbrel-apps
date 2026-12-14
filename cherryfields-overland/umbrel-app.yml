@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.7"
+version: "1.8.8"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Buttons for the day before and after, next to the date. Longer ranges load about four times faster: the tram and bus lines are worked out once instead of for every ride, points closer than 1 m are no longer sent, and the answer is compressed (a week: 0.3 MB instead of 7 MB).
+  Days computed once are kept and shown from there until something they depend on changes (their points, the settings, places, added tracks, map data or the version); today is always computed. Editing a trip opens at the part clicked, with its menu; the trip's Delete, Cancel and Save are in that menu, the dot's time field alone (lighter when from the way; emptied, back to it). Getting on and off shows the line's badge with a green arrow before it or a red one after it. The edit button in a list of several trips is no longer cut off.
 
 developer: cherryfields
 website: https://overland.p3k.app
