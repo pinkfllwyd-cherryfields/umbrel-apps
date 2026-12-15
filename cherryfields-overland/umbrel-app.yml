@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.9"
+version: "1.8.10"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Where you are now is shown as a check-in from 10 minutes after the last point (your picture on the map and the time bar, first under Check in?), and a place chosen for it is set once you leave. Check-ins to name can be muted. Check-ins show photos taken there and at that time; photos can be hidden (list in the settings, with the password). Times of check-ins can overlap others of the same place, added walks follow, photo markers stay at the closest zoom, hover lists are shorter and in order of time.
+  A check-in going on now over midnight: answering it no longer asks again, and it no longer stays under Check in? once answered.
 
 developer: cherryfields
 website: https://overland.p3k.app
