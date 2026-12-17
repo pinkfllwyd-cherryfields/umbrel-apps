@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.11"
+version: "1.8.12"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  A trip can be deleted where part of its time was deleted before (the two are joined). Car rides under 1 km are taken as walking or cycling.
+  Train rides follow the rail lines of Germany; ICE/IC/EC and regional trains are told apart. More GPS points are kept on fast rides. The live position is shown at the end of the track. Map data comes from the OpenStreetMap extracts of Germany instead of Overpass.
 
 developer: cherryfields
 website: https://overland.p3k.app
