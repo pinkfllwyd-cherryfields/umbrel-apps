@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-dawarich
 category: files
 name: Dawarich
-version: "1.26.0-1"
+version: "1.26.0-2"
 tagline: Self-hosted location history, to compare with Overland Tracks
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/dawarich.png
 description: >-

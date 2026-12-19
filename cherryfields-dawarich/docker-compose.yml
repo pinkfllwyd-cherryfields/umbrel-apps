@@ -50,8 +50,13 @@ services:
     restart: on-failure
     stop_grace_period: 60s
     mem_limit: 1536m
-    entrypoint: web-entrypoint.sh
-    command: ["bin/rails", "server", "-p", "3000", "-b", "::"]
+    # Rails' extra origin check off: some browsers (privacy settings) send "Origin: null",
+    # and every form (API key, import) failed with 422. The form token check stays on.
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        echo 'ActiveSupport.on_load(:action_controller_base) { self.forgery_protection_origin_check = false }' > /var/app/config/initializers/zz_umbrel_origin_check.rb
+        exec web-entrypoint.sh bin/rails server -p 3000 -b ::
     environment:
       PUID: "1000"
       PGID: "1000"
