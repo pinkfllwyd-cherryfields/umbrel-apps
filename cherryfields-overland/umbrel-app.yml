@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.13"
+version: "1.8.14"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Lower memory use: train rides read the rail lines from the map tiles on demand instead of keeping all of Germany in memory. The point classification page (/model) is removed; transport modes come from the rules as before.
+  When looking at an earlier day, the map zooms to that day's tracks and check-ins only; "You are here" is shown on the day of the last point only. Also in 1.8.13: lower memory use (map tiles on demand); the point classification page is removed.
 
 developer: cherryfields
 website: https://overland.p3k.app
