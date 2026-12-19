@@ -34,6 +34,8 @@ services:
       POSTGRES_USER: dawarich
       POSTGRES_PASSWORD: ${APP_SEED}
       POSTGRES_DB: dawarich
+      # (a folder of its own: initdb wants it empty, and data/db holds .gitkeep)
+      PGDATA: /var/lib/postgresql/data/pgdata
     volumes:
       - ${APP_DATA_DIR}/data/db:/var/lib/postgresql/data
     healthcheck:
