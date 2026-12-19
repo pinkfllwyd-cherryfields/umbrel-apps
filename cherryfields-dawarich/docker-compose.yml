@@ -61,8 +61,9 @@ services:
       PUID: "1000"
       PGID: "1000"
       RAILS_ENV: production
-      REDIS_URL: redis://redis:6379
-      DATABASE_HOST: db
+      # full container names: on umbrel's shared network "db" and "redis" can be other apps'
+      REDIS_URL: redis://cherryfields-dawarich_redis_1:6379
+      DATABASE_HOST: cherryfields-dawarich_db_1
       DATABASE_PORT: "5432"
       DATABASE_USERNAME: dawarich
       DATABASE_PASSWORD: ${APP_SEED}
