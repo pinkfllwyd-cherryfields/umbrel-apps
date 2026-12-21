@@ -1,10 +1,10 @@
 manifestVersion: 1
 id: cherryfields-overland
 category: files
-name: Overland Tracks
-version: "1.9.2"
+name: Memoroute
+version: "1.9.3"
 tagline: Receive and map location history from the Overland iOS app
-icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
+icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-overland/icon.png
 description: >-
   A small receiver for the Overland iOS app. Overland posts batches of points to
   /api/overland; they are stored as one file per day, unchanged, plus a compact
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Settings in tabs: Map (base maps chosen from a list and shown at once, theme, map data) and Photos. Photos without a position get one from the track or check-in, asked about on the map before anything is written to Immich; albums and folders can be left out. Arrow keys step through days, check-ins and trips. Regional and long-distance trains show their stations. The map data comes from the regions only: the tiles once loaded from Overpass are deleted.
+  New name and icon: Memoroute (formerly Overland Tracks). Check-ins are now called visits; adding one is "Log visit". The app can be added to the iPhone home screen (Safari → Share → Add to Home Screen) and starts without a connection, showing the data as last loaded. Arrow keys step through visits, or through trips and visits, when one is selected.
 
 developer: cherryfields
 website: https://overland.p3k.app
