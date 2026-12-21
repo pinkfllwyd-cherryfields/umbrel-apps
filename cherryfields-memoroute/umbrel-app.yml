@@ -1,0 +1,36 @@
+manifestVersion: 1
+id: cherryfields-memoroute
+category: files
+name: Memoroute
+version: "1.9.3"
+tagline: Receive and map location history from the Overland iOS app
+icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-memoroute/icon.png
+description: >-
+  A small receiver for the Overland iOS app. Overland posts batches of points to
+  /api/overland; they are stored as one file per day, unchanged, plus a compact
+  copy for the map. The web page shows any date range on an OpenStreetMap map,
+  with distance, visits, filter presets (settings page with live preview) and
+  GPX/GeoJSON export. Filters never change the stored data.
+
+
+  Endpoint for Overland: https://<host>/api/overland?token=<app password>.
+  The web page uses the same app password as its login.
+releaseNotes: >-
+  New name and icon: Memoroute (formerly Overland Tracks). Check-ins are now called visits; adding one is "Log visit". The app can be added to the iPhone home screen (Safari → Share → Add to Home Screen) and starts without a connection, showing the data as last loaded. Arrow keys step through visits, or through trips and visits, when one is selected.
+
+developer: cherryfields
+website: https://overland.p3k.app
+dependencies: []
+repo: https://github.com/aaronpk/Overland-iOS
+support: https://github.com/pinkfllwyd-cherryfields/umbrel-apps/issues
+
+port: 8477
+gallery: []
+path: ""
+
+deterministicPassword: true
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: cherryfields
+submission: ""
