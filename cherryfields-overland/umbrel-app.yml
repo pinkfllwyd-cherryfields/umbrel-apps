@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.9.0"
+version: "1.9.1"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Map data regions are managed in the app (Settings → Other → Map data): add, update or remove regions from Geofabrik; they are downloaded and cut on the server. A setting keeps a chosen amount of space free. The map data is stored more compactly (areas and addresses, which the app doesn't use, are left out). With a folder mounted at /maps (e.g. on a network drive), the map data is copied there and used from there; the old copy stays until deleted in the settings.
+  Map data regions are managed on a map (Settings → Other → Map data → Manage the regions on a map): a country shows how much of it is there; once selected, its parts. A region is added by its smallest parts, one after the other (each downloaded, cut and its download deleted), so little space is needed at a time; a whole country can be updated or removed at once. Rides without GPS fixes count as subway only where there is one (else train or tram/bus). Train rides follow the tracks also where they bend away from the recorded points.
 
 developer: cherryfields
 website: https://overland.p3k.app
