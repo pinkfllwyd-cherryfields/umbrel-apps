@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.16"
+version: "1.9.0"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Editing a recorded way keeps its GPS points: each part can follow the GPS points, the roads/rails, or go straight (from that point on). A dot moved near the line snaps onto the recording and takes its time. The map no longer zooms out when editing starts.
+  Map data regions are managed in the app (Settings → Other → Map data): add, update or remove regions from Geofabrik; they are downloaded and cut on the server. A setting keeps a chosen amount of space free. The map data is stored more compactly (areas and addresses, which the app doesn't use, are left out). With a folder mounted at /maps (e.g. on a network drive), the map data is copied there and used from there; the old copy stays until deleted in the settings.
 
 developer: cherryfields
 website: https://overland.p3k.app
