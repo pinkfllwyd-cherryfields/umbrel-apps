@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-overland
 category: files
 name: Overland Tracks
-version: "1.8.15"
+version: "1.8.16"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/owntracks.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  "You are here" no longer decides the zoom: the map fits the tracks and check-ins of the days chosen. Also since 1.8.13: lower memory use (map tiles on demand); the point classification page is removed.
+  Editing a recorded way keeps its GPS points: each part can follow the GPS points, the roads/rails, or go straight (from that point on). A dot moved near the line snaps onto the recording and takes its time. The map no longer zooms out when editing starts.
 
 developer: cherryfields
 website: https://overland.p3k.app
