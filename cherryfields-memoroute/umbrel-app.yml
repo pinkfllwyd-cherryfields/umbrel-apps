@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-memoroute
 category: files
 name: Memoroute
-version: "1.9.6"
+version: "1.9.7"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-memoroute/icon.png
 description: >-
@@ -16,7 +16,7 @@ description: >-
   Endpoint for Overland: https://<host>/api/overland?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  The map notes where map data is missing: for the rides shown through such a region, or for the place looked at when zoomed in, with Add.
+  A train ride across a gap in the map data no longer takes minutes (the day failed to load).
 
 developer: cherryfields
 website: https://overland.p3k.app
