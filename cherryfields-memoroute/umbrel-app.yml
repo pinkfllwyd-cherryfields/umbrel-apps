@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-memoroute
 category: files
 name: Memoroute
-version: "1.9.81"
+version: "1.9.82"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-memoroute/icon.png
 description: >-
@@ -17,7 +17,7 @@ description: >-
   Endpoint for OwnTracks (HTTP mode): https://<host>/api/owntracks?token=<app password>.
   The web page uses the same app password as its login.
 releaseNotes: >-
-  Recorded walks, bike rides and drives on their paths and roads, off for a whole one or a part in its details.
+  Long ranges keep the bends of the line; on the paths for a part of a way in its dot menu.
 
 developer: cherryfields
 website: https://overland.p3k.app
