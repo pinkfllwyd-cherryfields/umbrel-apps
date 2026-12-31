@@ -1,0 +1,31 @@
+manifestVersion: 1
+id: cherryfields-tapedeck
+category: media
+name: Tapedeck
+version: "0.1.0"
+tagline: Web player for Navidrome with offline downloads
+icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-tapedeck/icon.png
+description: >-
+  A small web player for Navidrome that can be added to the home screen. Albums
+  and playlists can be downloaded and played without a connection; plays and
+  favourites are sent to the server once it is reachable again. Log in with a
+  Navidrome account. The offline part needs HTTPS.
+releaseNotes: >-
+  First version.
+
+developer: cherryfields
+website: https://www.navidrome.org
+dependencies: []
+repo: https://github.com/pinkfllwyd-cherryfields/umbrel-apps
+support: https://github.com/pinkfllwyd-cherryfields/umbrel-apps/issues
+
+port: 8481
+gallery: []
+path: ""
+
+deterministicPassword: false
+defaultUsername: ""
+defaultPassword: ""
+
+submitter: cherryfields
+submission: ""

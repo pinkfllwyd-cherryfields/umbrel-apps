@@ -1,0 +1,40 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: cherryfields-tapedeck_web_1
+      APP_PORT: 8480
+      # Only serves the player's static files; the login is Navidrome's own.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: alpine:3.22@sha256:49340b346798875b5592e5d420241f2f9cfba5f47e62ebb1446a1b34734e898f
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 10s
+    mem_limit: 64m
+    # Downloads the binary for this version from the GitHub release
+    # (checksum-pinned) into data/bin on first start, then runs it.
+    entrypoint: ["/bin/sh", "-euc"]
+    command:
+      - |
+        v=0.1.0
+        case "$$(uname -m)" in
+          aarch64) a=arm64; s=0b0d7c42c11767737bca93742346942c715987a055402196e7d424c41a8aa173 ;;
+          x86_64)  a=amd64; s=6cb9b4cbf4eea8158b3aa7c32a55acca61e9f112455961d04a9068f06e340b0b ;;
+          *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
+        esac
+        f=/app/tapedeck-$$v-$$a
+        if [ ! -x "$$f" ]; then
+          echo "downloading tapedeck $$v ($$a)"
+          wget -qO "$$f.tmp" "https://github.com/pinkfllwyd-cherryfields/umbrel-apps/releases/download/tapedeck-v$$v/tapedeck-linux-$$a"
+          echo "$$s  $$f.tmp" | sha256sum -c -
+          chmod 755 "$$f.tmp"
+          mv "$$f.tmp" "$$f"
+          find /app -maxdepth 1 -name 'tapedeck*' ! -name "$${f##*/}" -exec rm -f {} +
+        fi
+        exec "$$f" -listen=0.0.0.0:8480
+    volumes:
+      # Downloaded binary
+      - ${APP_DATA_DIR}/data/bin:/app
