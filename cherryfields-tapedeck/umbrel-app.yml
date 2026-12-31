@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-tapedeck
 category: media
 name: Tapedeck
-version: "0.1.0"
+version: "0.2.0"
 tagline: Web player for Navidrome with offline downloads
 icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-tapedeck/icon.png
 description: >-
@@ -11,7 +11,7 @@ description: >-
   favourites are sent to the server once it is reachable again. Log in with a
   Navidrome account. The offline part needs HTTPS.
 releaseNotes: >-
-  First version.
+  Previous/next on the lock screen; how much of a song is loaded, in the big and the small player; press and hold a song for its menu.
 
 developer: cherryfields
 website: https://www.navidrome.org
