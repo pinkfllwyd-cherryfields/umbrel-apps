@@ -2,7 +2,7 @@ manifestVersion: 1
 id: cherryfields-memoroute
 category: files
 name: Memoroute
-version: "1.10.32"
+version: "1.10.33"
 tagline: Receive and map location history from the Overland iOS app
 icon: https://cdn.jsdelivr.net/gh/pinkfllwyd-cherryfields/umbrel-apps@main/cherryfields-memoroute/icon.png
 description: >-
