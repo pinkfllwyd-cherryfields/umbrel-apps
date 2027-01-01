@@ -21,10 +21,10 @@ services:
     entrypoint: ["/bin/sh", "-euc"]
     command:
       - |
-        v=1.10.37
+        v=1.10.38
         case "$$(uname -m)" in
-          aarch64) a=arm64; s=fe79bba54bf4f644ccf06d7413c6a0b89688caa31104f12a0d4b7ae7d1c43a5b ;;
-          x86_64)  a=amd64; s=de0e51d781415569f334a18c8858f34cf333a270b0484c4fd102be33995ef7f8 ;;
+          aarch64) a=arm64; s=0d907529775ef6c032bded3d0943144e3e21d1964e5824da7e8ee46e64d84f0f ;;
+          x86_64)  a=amd64; s=f1700b24e9f0cb06b5c76cca5fd3a42df91fcddd191801d3db7a71586660f952 ;;
           *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
         esac
         f=/app/overland-tracks-$$v-$$a
