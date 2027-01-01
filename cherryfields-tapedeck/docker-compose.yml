@@ -19,10 +19,10 @@ services:
     entrypoint: ["/bin/sh", "-euc"]
     command:
       - |
-        v=0.4.0
+        v=0.4.1
         case "$$(uname -m)" in
-          aarch64) a=arm64; s=b44e593a5d5374f4fe6954ac15c269a8066abb8a276755dae26e9695870c547c ;;
-          x86_64)  a=amd64; s=dcfe825c065c41cd41455b9bef669b1ae3218b477f56fa5b9a8354c2b6e8d03b ;;
+          aarch64) a=arm64; s=857ee76601ba6caf396316f775a2c984ecb1f9a16053f69a705269ede25cad16 ;;
+          x86_64)  a=amd64; s=ab36330b368adfafddd48f7ede83347dac0fb9c16c146f0c6eea4b6dc5ef17ea ;;
           *) echo "unsupported architecture $$(uname -m)"; exit 1 ;;
         esac
         f=/app/tapedeck-$$v-$$a
